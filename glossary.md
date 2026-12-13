@@ -7,7 +7,6 @@
 ![Terms](https://img.shields.io/badge/Terms-250%2B-blue)
 ![Level](https://img.shields.io/badge/Level-Beginner%20to%20Advanced-green)
 
-[📚 System Design index](README.md)
 
 </div>
 
@@ -1636,4 +1635,3 @@ When you meet a new term in a chapter, add it under the right section with:
 2. A short **example or analogy**.
 3. A **level tag** (🟢 🟡 🔴).
 
-[📚 System Design index](README.md)
