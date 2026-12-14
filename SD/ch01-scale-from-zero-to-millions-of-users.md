@@ -8,7 +8,7 @@
 ![Level](https://img.shields.io/badge/Level-Foundation-green)
 ![Extras](https://img.shields.io/badge/Extras-gaps%20filled-orange)
 
-[📚 Index](README.md) · [Next: Chapter 2 ➡](ch02-back-of-the-envelope-estimation.md)
+[📚 Index](README.md) · [📖 Glossary](../glossary.md) · [Next: Chapter 2 ➡](ch02-back-of-the-envelope-estimation.md)
 
 </div>
 
